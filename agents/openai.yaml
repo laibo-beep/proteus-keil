@@ -1,0 +1,4 @@
+interface:
+  display_name: "Proteus 与 Keil 工程操作"
+  short_description: "直接绘制 Proteus 原理图，编写并构建 Keil 固件，连接两者运行仿真"
+  default_prompt: "用 $proteus-keil 在 Proteus 搭建一个单片机 LED 电路，在 Keil 编写并编译固件，然后验证仿真。"
